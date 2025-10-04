@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Portfolio</title>
+  <style>
+    /* General Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  line-height: 1.6;
+  background: #fcfdfdea;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  padding: 1rem 2rem;
+}
+
+.navbar .logo {
+  color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.navbar .nav-links {
+  list-style: none;
+  display: flex;
+}
+
+.navbar .nav-links li {
+  margin-left: 20px;
+}
+
+.navbar .nav-links a {
+  color: #fff;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.navbar .nav-links a:hover {
+  color: #00adb5;
+}
+
+/* Sections */
+.section {
+  padding: 3rem 2rem;
+  text-align: center;
+}
+
+.section h2 {
+  margin-bottom: 1rem;
+  font-size: 2rem;
+  color: #00adb5;
+}
+
+.highlight {
+  color: #00adb5;
+}
+
+/* Skills */
+.skills-list {
+  list-style: none;
+  margin-top: 1rem;
+}
+
+.skills-list li {
+  background: #00adb5;
+  color: #fff;
+  display: inline-block;
+  margin: 5px;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+/* Projects */
+.project-card {
+  background: #fff;
+  margin: 1rem auto;
+  padding: 1rem;
+  max-width: 500px;
+  border-radius: 8px;
+  box-shadow: 0px 3px 6px rgba(0,0,0,0.1);
+}
+
+/* Contact Form */
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+}
+
+form input, form textarea, form button {
+  margin: 10px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+form input, form textarea {
+  background: #eaeaea;
+}
+
+form button {
+  background: #00adb5;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+form button:hover {
+  background: #007a80;
+}
+
+#responseMsg {
+  margin-top: 10px;
+  font-weight: bold;
+  color: green;
+}
+
+/* Footer */
+/* Footer */
+footer {
+  text-align: center;
+  padding: 1rem;
+  background: #222;
+  color: #fff;
+  margin-top: 2rem;
+}
+
+footer p {
+  margin: 5px 0;
+}
+
+footer a {
+  color: #00adb5;
+  text-decoration: none;
+  margin: 0 5px;
+  transition: color 0.3s;
+}
+
+footer a:hover {
+  color: #fff;
+}
+
+
+.home-image img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%; /* makes it circular */
+  object-fit: cover;  /* ensures face fits inside */
+  border: 5px solid #00adb5; /* stylish border */
+  box-shadow: 0px 8px 20px rgba(0,0,0,0.3); /* glow effect */
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover effect */
+.home-image img:hover {
+  transform: scale(1.05); /* zoom slightly */
+  box-shadow: 0px 12px 25px rgba(0, 173, 181, 0.6); /* glowing border */
+}
+  </style>
+</head>
+<body>
+  <!-- Navigation Bar -->
+  <header>
+    <nav class="navbar">
+      <div class="logo">My Portfolio</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  
+  <!-- Home Section -->
+<section id="home" class="section home-section">
+  <div class="home-content">
+    <div class="home-text">
+      <h1>Hi, I'm <span class="highlight">Pabboji Vinay Chary</span></h1>
+      <p>A Computer Science Engineering Student passionate about technology and problem solving.</p>
+    </div>
+    <div class="home-image">
+      <img src="vinaypic.jpg" alt="Profile Picture">
+    </div>
+  </div>
+</section>
+
+
+  <!-- About Section -->
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>
+       I am a B.Tech final year student specializing in Computer Science Engineering. 
+    With a strong foundation in programming, software development, and emerging technologies, 
+    I am passionate about building innovative solutions, exploring new technologies, 
+    and preparing myself for exciting opportunities in the tech industry.
+    </p>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="section">
+    <h2>Skills</h2>
+    <ul class="skills-list">
+      <li>HTML</li>
+      <li>Python</li>
+      <li>CSS</li>
+      <li>JavaScript</li>
+      
+    </ul>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="project-card">
+      <h3>Noise reduction in web data</h3>
+      <p>Developed a Noise Web Data Learning (NWDL) algorithm that adapts to dynamic user interests, reducing irrelevant content while preserving valuable information. Enhances web user profiles by minimizing data loss during noise reduction.
+</p>
+    </div>
+    <div class="project-card">
+      <h3>Prediction of used car prices using artificial neural networks and machine learning</h3>
+      <p>Explored machine learning models (ANN and SVM) to predict used car prices based on features like mileage, age, and brand. Compared model accuracy, highlighting SVM’s strength in forecasting high-value vehicles.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Your Name" required>
+      <input type="email" id="email" placeholder="Your Email" required>
+      <textarea id="message" placeholder="Your Message" required></textarea>
+      <button type="submit">Send</button>
+    </form>
+    <p id="responseMsg"></p>
+  </section>
+
+  <footer>
+  <p>© 2025 Pabboji Vinay Chary | Computer Science Engineering Student</p>
+  
+
+  
+  <p>
+    📧 <a href="mailto:vinaycharypabboji@gmail.com">vinaycharypabboji@gmail.com</a> |
+    
+
+
+</footer>
+
+  <script>// Contact form submission handler
+document.getElementById("contactForm").addEventListener("submit", function(e) {
+  e.preventDefault(); // Prevent form refresh
+  document.getElementById("responseMsg").textContent = "Thank you! Your message has been sent.";
+  this.reset(); // Clear form fields
+});</script>
+</body>
+</html>
